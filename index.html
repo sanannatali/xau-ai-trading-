@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XAUUSD AI Intelligence</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090d14;color:#e8edf5;font-family:Arial,sans-serif}
+header{padding:22px 7%;border-bottom:1px solid #202938;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:20px;font-weight:bold;letter-spacing:1px}
+.logo span{color:#d8ae61}
+.status{font-size:12px;color:#ffbd65}
+main{max-width:1100px;margin:35px auto;padding:0 20px}
+h1{font-size:30px;margin-bottom:8px}
+.sub{color:#8290a3;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:28px 0}
+.card{background:#111925;border:1px solid #253247;border-radius:12px;padding:20px}
+.card small{color:#8998aa}
+.value{font-size:22px;font-weight:bold;margin-top:12px}
+.gold{color:#e6bd72}
+.panel{background:#111925;border:1px solid #253247;border-radius:14px;padding:25px;margin-top:20px}
+.panel h2{font-size:18px;margin-top:0}
+button{background:#d5aa60;color:#10141c;border:0;border-radius:8px;padding:15px 25px;font-weight:bold;font-size:15px;cursor:pointer;width:100%;margin-top:18px}
+button:hover{background:#edc77e}
+.result{background:#0b111b;border-radius:10px;padding:18px;margin-top:18px;color:#aab7c8;line-height:1.7}
+.footer{color:#64748b;font-size:12px;text-align:center;padding:35px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}header{padding:18px}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">XAUUSD <span>AI INTELLIGENCE</span></div>
+ <div class="status">● DATA NOT CONNECTED</div>
+</header>
+<main>
+ <h1>Gold Market Intelligence</h1>
+ <div class="sub">Independent AI market analysis · Manual trading only</div>
+
+ <div class="grid">
+  <div class="card">
+   <small>ASSET</small>
+   <div class="value gold">XAU / USD</div>
+  </div>
+  <div class="card">
+   <small>TIMEFRAME</small>
+   <div class="value">M1 · M5 · M15 · H1</div>
+  </div>
+  <div class="card">
+   <small>MARKET FEED</small>
+   <div class="value">Not connected</div>
+  </div>
+ </div>
+
+ <div class="panel">
+  <h2>AI Market Analysis</h2>
+  <div class="sub">Analyse market conditions and evaluate competing scenarios.</div>
+  <button onclick="analyse()">GET SIGNAL</button>
+  <div class="result" id="result">
+   Waiting for a real market-data connection.
+   <br>No fabricated prices or signals will be displayed.
+  </div>
+ </div>
+
+ <div class="panel">
+  <h2>Analysis Modules</h2>
+  <div class="result">
+   ✓ Market Structure<br>
+   ✓ Liquidity Analysis<br>
+   ✓ Price Action<br>
+   ✓ Order Flow<br>
+   ✓ Technical Indicators<br>
+   ✓ News & Volatility<br>
+   ✓ Risk / Reward Evaluation
+  </div>
+ </div>
+ <div class="footer">XAUUSD AI Trading Intelligence · Version 1.0</div>
+</main>
+<script>
+function analyse(){
+ document.getElementById("result").innerHTML =
+ "No signal generated. Real XAUUSD market data and AI analysis connection are not configured yet.";
+}
+</script>
+</body>
+</html>
